@@ -1,0 +1,17 @@
+# IDE
+/.vs
+/.vscode
+/.idea
+
+# build output
+/build
+/out
+*.o
+*.d
+*.exe
+/students
+
+# generated data
+/files/students*.txt
+/files/failed_*.txt
+/files/passed_*.txt
